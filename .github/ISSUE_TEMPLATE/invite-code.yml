@@ -1,0 +1,30 @@
+name: 分享 Muse 邀请码
+description: 在这里分享你的 Muse 邀请码，互助使用
+title: "[Invite Code] "
+body:
+  - type: input
+    id: code
+    attributes:
+      label: 你的 Muse 邀请码
+      placeholder: 例如 5TD29P
+    validations:
+      required: true
+  - type: input
+    id: remaining
+    attributes:
+      label: 剩余次数
+      placeholder: 例如 30
+    validations:
+      required: false
+  - type: textarea
+    id: intro
+    attributes:
+      label: 一句话介绍
+      placeholder: 分享我的 Muse 邀请码，加入后 48 小时内在设置中兑换，双方各得 10 亿 Muse 代币。
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 注意事项
+      options:
+        - label: 我已知晓不要在公开区泄露手机号、订单号等隐私信息
+          required: true
